@@ -1,0 +1,132 @@
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #fff;
+}
+
+h1, h2, h3 {
+    margin-bottom: 0.5em;
+}
+
+a {
+    text-decoration: none;
+}
+
+.hero {
+    background: linear-gradient(to right, #f9d423, #ff4e50);
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+.hero h1 {
+    font-size: 2.5em;
+}
+.hero p {
+    margin: 10px 0 20px;
+}
+.btn {
+    background-color: #fff;
+    color: #ff4e50;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    display: inline-block;
+    transition: 0.3s;
+}
+.btn:hover {
+    background-color: #ffe3e3;
+}
+
+.packs {
+    padding: 40px 20px;
+    background-color: #f9f9f9;
+    text-align: center;
+}
+.pack-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+.pack {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #ccc;
+    padding: 20px;
+    width: 280px;
+    text-align: center;
+}
+.pack img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.necesitas {
+    background-color: #fff3cd;
+    padding: 40px 20px;
+    text-align: center;
+}
+.necesitas ul {
+    list-style: none;
+    padding: 0;
+    max-width: 600px;
+    margin: 20px auto 0;
+}
+.necesitas li {
+    margin: 10px 0;
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+.galeria {
+    background-color: #f1f1f1;
+    padding: 40px 20px;
+    text-align: center;
+}
+.carrusel {
+    display: flex;
+    overflow-x: auto;
+    gap: 10px;
+    padding: 10px;
+}
+.carrusel img {
+    max-height: 200px;
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+
+.contacto {
+    padding: 40px 20px;
+    text-align: center;
+}
+.contacto form {
+    max-width: 500px;
+    margin: auto;
+    display: grid;
+    gap: 10px;
+}
+input, select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+footer {
+    background-color: #ff4e50;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+.social a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.social a:hover {
+    text-decoration: underline;
+}
